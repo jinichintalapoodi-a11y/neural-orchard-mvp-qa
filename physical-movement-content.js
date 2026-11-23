@@ -6,7 +6,7 @@ export const categories = [
     safety: 'Choose a comfortable range and manageable resistance. Build up gradually. A seated option can help if standing is difficult.',
   },
   {
-    id: 'balance', name: 'Balance for Tomorrow',
+    id: 'balance', name: 'Balance Before You Need It',
     description: 'Practice steady standing and controlled weight shifts.',
     safety: 'Use a fixed countertop or railing for support. If you’ve had recent falls or feel unsteady even with support, ask a healthcare professional about suitable exercises.',
   },
@@ -34,7 +34,7 @@ export const categories = [
     description: 'Explore gentle mobility, stretching, breathing, and recovery.',
     safety: 'Move within a comfortable range. Use a stable chair for seated options and stop if a movement causes pain or dizziness.',
   },
-].filter(({ id }) => id === 'strength' || id === 'balance');
+];
 
 // Founder selection adds a candidate to the registry. Publication requires a recorded review.
 export const exerciseCatalog = [
